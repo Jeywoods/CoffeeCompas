@@ -23,6 +23,9 @@
 		00000000000000000000020E /* ShopMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010E /* ShopMapView.swift */; };
 		00000000000000000000020F /* AddShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010F /* AddShopView.swift */; };
 		000000000000000000000210 /* ShopsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* ShopsStore.swift */; };
+		000000000000000000000211 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* AuthStore.swift */; };
+		000000000000000000000212 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000112 /* AuthView.swift */; };
+		000000000000000000000213 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000113 /* AccountView.swift */; };
 		000000000000000000000222 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 000000000000000000000221 /* Supabase */; };
 /* End PBXBuildFile section */
 
@@ -44,6 +47,9 @@
 		00000000000000000000010E /* ShopMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopMapView.swift; sourceTree = "<group>"; };
 		00000000000000000000010F /* AddShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddShopView.swift; sourceTree = "<group>"; };
 		000000000000000000000110 /* ShopsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopsStore.swift; sourceTree = "<group>"; };
+		000000000000000000000111 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		000000000000000000000112 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		000000000000000000000113 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -92,6 +98,7 @@
 				000000000000000000000102 /* SupabaseConfig.swift */,
 				000000000000000000000103 /* UserSession.swift */,
 				000000000000000000000104 /* LocationService.swift */,
+				000000000000000000000111 /* AuthStore.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -125,6 +132,8 @@
 				00000000000000000000010E /* ShopMapView.swift */,
 				00000000000000000000010F /* AddShopView.swift */,
 				000000000000000000000110 /* ShopsStore.swift */,
+				000000000000000000000112 /* AuthView.swift */,
+				000000000000000000000113 /* AccountView.swift */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -219,6 +228,9 @@
 				00000000000000000000020E /* ShopMapView.swift in Sources */,
 				00000000000000000000020F /* AddShopView.swift in Sources */,
 				000000000000000000000210 /* ShopsStore.swift in Sources */,
+				000000000000000000000211 /* AuthStore.swift in Sources */,
+				000000000000000000000212 /* AuthView.swift in Sources */,
+				000000000000000000000213 /* AccountView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -1,52 +1,17 @@
 import Foundation
 import Supabase
 
-/// Анонимный вход: один раз создаёт пользователя и дальше использует сохранённую сессию.
-/// Актор нужен, чтобы параллельные запросы при старте не создали двух пользователей.
-actor SupabaseAuth {
-    private let client: SupabaseClient
-    private var pending: Task<UUID, Error>?
-
-    init(client: SupabaseClient) {
-        self.client = client
-    }
-
-    func userID() async throws -> UUID {
-        if let pending { return try await pending.value }
-        let client = self.client
-        let task = Task<UUID, Error> {
-            if let session = try? await client.auth.session {
-                return session.user.id
-            }
-            return try await client.auth.signInAnonymously().user.id
-        }
-        pending = task
-        do {
-            return try await task.value
-        } catch {
-            pending = nil
-            throw error
-        }
-    }
-}
-
 struct SupabaseShopRepository: ShopRepository {
-    private let client: SupabaseClient
-    private let auth: SupabaseAuth
+    private let client = SupabaseConfig.client
 
-    init() {
-        let client = SupabaseClient(
-            supabaseURL: SupabaseConfig.url,
-            supabaseKey: SupabaseConfig.publishableKey
-        )
-        self.client = client
-        self.auth = SupabaseAuth(client: client)
+    private func currentUserID() async throws -> UUID {
+        try await client.auth.session.user.id
     }
 
     // MARK: - ShopRepository
 
     func fetchShops(near center: Coordinate, radiusMeters: Int) async throws -> [Shop] {
-        let userID = try await auth.userID()
+        let userID = try await currentUserID()
 
         let rows: [NearbyShopDTO] = try await client
             .rpc("nearby_shops", params: NearbyParams(
@@ -70,7 +35,7 @@ struct SupabaseShopRepository: ShopRepository {
     }
 
     func fetchComments(shopID: UUID) async throws -> [Comment] {
-        _ = try await auth.userID()
+        _ = try await currentUserID()
         let rows: [CommentDTO] = try await client
             .from("comments")
             .select()
@@ -82,7 +47,7 @@ struct SupabaseShopRepository: ShopRepository {
     }
 
     func addShop(_ shop: Shop) async throws -> Shop {
-        _ = try await auth.userID()
+        _ = try await currentUserID()
         let newID: UUID = try await client
             .rpc("add_shop", params: AddShopParams(
                 p_name: shop.name,
@@ -110,7 +75,7 @@ struct SupabaseShopRepository: ShopRepository {
     }
 
     func setRating(shopID: UUID, stars: Int) async throws -> RatingSummary {
-        let userID = try await auth.userID()
+        let userID = try await currentUserID()
 
         try await client
             .from("ratings")
@@ -130,7 +95,7 @@ struct SupabaseShopRepository: ShopRepository {
     }
 
     func addComment(shopID: UUID, text: String) async throws -> Comment {
-        let userID = try await auth.userID()
+        let userID = try await currentUserID()
         let row: CommentDTO = try await client
             .from("comments")
             .insert(NewComment(

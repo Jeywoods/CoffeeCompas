@@ -1,4 +1,5 @@
 import Foundation
+import Supabase
 
 enum SupabaseConfig {
     /// Project URL из панели Supabase, например https://abcdxyz.supabase.co
@@ -7,6 +8,8 @@ enum SupabaseConfig {
     static let publishableKey = "YOUR_SUPABASE_PUBLISHABLE_KEY"
 
     static var url: URL { URL(string: urlString)! }
+
+    static let client = SupabaseClient(supabaseURL: url, supabaseKey: publishableKey)
 
     /// Пока значения не заполнены, приложение работает на моковых данных.
     static var isConfigured: Bool {
