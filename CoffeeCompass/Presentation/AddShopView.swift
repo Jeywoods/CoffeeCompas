@@ -112,6 +112,7 @@ struct AddShopView: View {
                 .compactMap { $0 }
                 .joined(separator: " ")
             let resolved = [street, placemark.locality]
+                .compactMap { $0 }
                 .filter { !$0.isEmpty }
                 .joined(separator: ", ")
             if !resolved.isEmpty {
