@@ -1,0 +1,366 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000201 /* CoffeeCompassApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000101 /* CoffeeCompassApp.swift */; };
+		000000000000000000000202 /* SupabaseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000102 /* SupabaseConfig.swift */; };
+		000000000000000000000203 /* UserSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000103 /* UserSession.swift */; };
+		000000000000000000000204 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000104 /* LocationService.swift */; };
+		000000000000000000000205 /* MockShopRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000105 /* MockShopRepository.swift */; };
+		000000000000000000000206 /* RepositoryFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000106 /* RepositoryFactory.swift */; };
+		000000000000000000000207 /* SupabaseShopRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000107 /* SupabaseShopRepository.swift */; };
+		000000000000000000000208 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000108 /* Models.swift */; };
+		000000000000000000000209 /* ShopRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000109 /* ShopRepository.swift */; };
+		00000000000000000000020A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010A /* Components.swift */; };
+		00000000000000000000020B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* RootView.swift */; };
+		00000000000000000000020C /* ShopDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010C /* ShopDetailView.swift */; };
+		00000000000000000000020D /* ShopListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010D /* ShopListView.swift */; };
+		00000000000000000000020E /* ShopMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010E /* ShopMapView.swift */; };
+		00000000000000000000020F /* AddShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010F /* AddShopView.swift */; };
+		000000000000000000000210 /* ShopsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* ShopsStore.swift */; };
+		000000000000000000000222 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 000000000000000000000221 /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000005 /* CoffeeCompass.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoffeeCompass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000101 /* CoffeeCompassApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeCompassApp.swift; sourceTree = "<group>"; };
+		000000000000000000000102 /* SupabaseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseConfig.swift; sourceTree = "<group>"; };
+		000000000000000000000103 /* UserSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSession.swift; sourceTree = "<group>"; };
+		000000000000000000000104 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		000000000000000000000105 /* MockShopRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockShopRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000106 /* RepositoryFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryFactory.swift; sourceTree = "<group>"; };
+		000000000000000000000107 /* SupabaseShopRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseShopRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000108 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		000000000000000000000109 /* ShopRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopRepository.swift; sourceTree = "<group>"; };
+		00000000000000000000010A /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		00000000000000000000010B /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		00000000000000000000010C /* ShopDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopDetailView.swift; sourceTree = "<group>"; };
+		00000000000000000000010D /* ShopListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopListView.swift; sourceTree = "<group>"; };
+		00000000000000000000010E /* ShopMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopMapView.swift; sourceTree = "<group>"; };
+		00000000000000000000010F /* AddShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddShopView.swift; sourceTree = "<group>"; };
+		000000000000000000000110 /* ShopsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopsStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000222 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* CoffeeCompass */,
+				000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* CoffeeCompass.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* CoffeeCompass */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000101 /* CoffeeCompassApp.swift */,
+				000000000000000000000010 /* Core */,
+				000000000000000000000011 /* Data */,
+				000000000000000000000012 /* Domain */,
+				000000000000000000000013 /* Presentation */,
+			);
+			path = CoffeeCompass;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000102 /* SupabaseConfig.swift */,
+				000000000000000000000103 /* UserSession.swift */,
+				000000000000000000000104 /* LocationService.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000105 /* MockShopRepository.swift */,
+				000000000000000000000106 /* RepositoryFactory.swift */,
+				000000000000000000000107 /* SupabaseShopRepository.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		000000000000000000000012 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000108 /* Models.swift */,
+				000000000000000000000109 /* ShopRepository.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		000000000000000000000013 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010A /* Components.swift */,
+				00000000000000000000010B /* RootView.swift */,
+				00000000000000000000010C /* ShopDetailView.swift */,
+				00000000000000000000010D /* ShopListView.swift */,
+				00000000000000000000010E /* ShopMapView.swift */,
+				00000000000000000000010F /* AddShopView.swift */,
+				000000000000000000000110 /* ShopsStore.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000004 /* CoffeeCompass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000A /* Build configuration list for PBXNativeTarget "CoffeeCompass" */;
+			buildPhases = (
+				000000000000000000000006 /* Sources */,
+				000000000000000000000007 /* Frameworks */,
+				000000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoffeeCompass;
+			packageProductDependencies = (
+				000000000000000000000221 /* Supabase */,
+			);
+			productName = CoffeeCompass;
+			productReference = 000000000000000000000005 /* CoffeeCompass.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					000000000000000000000004 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000009 /* Build configuration list for PBXProject "CoffeeCompass" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			packageReferences = (
+				000000000000000000000220 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000004 /* CoffeeCompass */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000201 /* CoffeeCompassApp.swift in Sources */,
+				000000000000000000000202 /* SupabaseConfig.swift in Sources */,
+				000000000000000000000203 /* UserSession.swift in Sources */,
+				000000000000000000000204 /* LocationService.swift in Sources */,
+				000000000000000000000205 /* MockShopRepository.swift in Sources */,
+				000000000000000000000206 /* RepositoryFactory.swift in Sources */,
+				000000000000000000000207 /* SupabaseShopRepository.swift in Sources */,
+				000000000000000000000208 /* Models.swift in Sources */,
+				000000000000000000000209 /* ShopRepository.swift in Sources */,
+				00000000000000000000020A /* Components.swift in Sources */,
+				00000000000000000000020B /* RootView.swift in Sources */,
+				00000000000000000000020C /* ShopDetailView.swift in Sources */,
+				00000000000000000000020D /* ShopListView.swift in Sources */,
+				00000000000000000000020E /* ShopMapView.swift in Sources */,
+				00000000000000000000020F /* AddShopView.swift in Sources */,
+				000000000000000000000210 /* ShopsStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CoffeeCompass/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeeCompass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CoffeeCompass/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CoffeeCompass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000009 /* Build configuration list for PBXProject "CoffeeCompass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000B /* Debug */,
+				00000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000A /* Build configuration list for PBXNativeTarget "CoffeeCompass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000D /* Debug */,
+				00000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		000000000000000000000220 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		000000000000000000000221 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000220 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
