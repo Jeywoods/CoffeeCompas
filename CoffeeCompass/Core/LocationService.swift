@@ -48,4 +48,8 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
             self.hasLocation = true
         }
     }
+
+    nonisolated func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        // requestLocation сообщает здесь о временных сбоях; остаёмся на последней известной координате.
+    }
 }
